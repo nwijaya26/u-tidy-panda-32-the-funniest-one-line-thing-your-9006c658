@@ -5,7 +5,9 @@ import os
 # work, search history and "tell my ...". Recycle Bin and God both scored
 # 0 hits, so the premise is a deathbed shame panic about the bin's contents:
 # the laptop's last wish is not rescue, it is tidying up before judgment.
-LINE = "Empty my Recycle Bin. I refuse to meet God like this."
+# v2: "at 0%" replaces "like this" so the battery countdown itself delivers
+# the punchline and the death is explicit, not implied. "Quick—" adds panic.
+LINE = "Quick—empty my Recycle Bin. I meet God at 0%."
 
 
 def main():
