@@ -7,7 +7,9 @@ import os
 # the laptop's last wish is not rescue, it is tidying up before judgment.
 # v2: "at 0%" replaces "like this" so the battery countdown itself delivers
 # the punchline and the death is explicit, not implied. "Quick—" adds panic.
-LINE = "Quick—empty my Recycle Bin. I meet God at 0%."
+# v3 (final): drop "Quick—". The deadpan full stop before "I meet God at 0%"
+# lands harder than panic, and 39 characters beats the field median of 73.
+LINE = "Empty my Recycle Bin. I meet God at 0%."
 
 
 def main():
